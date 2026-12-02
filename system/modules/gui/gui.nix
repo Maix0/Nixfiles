@@ -105,7 +105,7 @@ in {
       fzf
       krita
       aseprite
-      mypaint
+        #mypaint
       virt-viewer
       waypipe
       wdisplays
