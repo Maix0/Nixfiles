@@ -72,7 +72,15 @@ in {
     powerManagement.enable = true;
     services = {
       power-profiles-daemon.enable = true;
-      resolved.enable = true;
+      resolved = {
+        enable = true;
+        settings.Resolve = {
+          FallbackDNS = [
+            "1.1.1.1"
+            "1.0.0.1"
+          ];
+        };
+      };
       fprintd.enable = true;
     };
     networking = {
@@ -80,6 +88,11 @@ in {
       interfaces = {
         wlp1s0.useDHCP = true;
       };
+      nameservers = [
+        "1.1.1.1"
+        "1.0.0.1"
+      ];
+
       firewall.allowedTCPPorts = [8080 8085 5201 80 443];
     };
     system.stateVersion = "26.05";
