@@ -3,6 +3,9 @@
   lib,
   ...
 }: {
+  flake-file.inputs = {
+    nixpkgs-stable.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+  };
   perSystem = {
     pkgs,
     self',

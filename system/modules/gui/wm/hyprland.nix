@@ -1,6 +1,15 @@
 {inputs, ...}: let
   moduleName = "gui-hyprland";
 in {
+  flake-file.inputs = {
+    hyprland.url = "github:hyprwm/Hyprland";
+    rose-pine-hyprcursor = {
+      url = "github:ndom91/rose-pine-hyprcursor";
+      inputs.nixpkgs.follows = "hyprland/nixpkgs";
+      inputs.hyprlang.follows = "hyprland/hyprlang";
+    };
+  };
+
   flake.modules.nixos.${moduleName} = {pkgs, ...}: {
     imports = with inputs.self.modules.nixos; [
       # gui-hyprlock

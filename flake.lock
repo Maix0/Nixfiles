@@ -67,6 +67,21 @@
         "type": "github"
       }
     },
+    "flake-file": {
+      "locked": {
+        "lastModified": 1796241694,
+        "narHash": "sha256-AShOpvtpN9K0AfevWIlV6yjnL6Nb2tUsp4gjPVqs6t8=",
+        "owner": "denful",
+        "repo": "flake-file",
+        "rev": "14e9d8273253aaa23477b3b2ac039db6922f307a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "denful",
+        "repo": "flake-file",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -202,19 +217,17 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1796298006,
-        "narHash": "sha256-lbiOzcM98yhb5klEBeCJygvOUo9/mdGXfByesbmDWKY=",
-        "ref": "refs/heads/main",
-        "rev": "305c646f729e626b5ba77157576e5601df0bf585",
-        "revCount": 8244,
-        "submodules": true,
-        "type": "git",
-        "url": "https://github.com/hyprwm/Hyprland"
+        "lastModified": 1796417538,
+        "narHash": "sha256-YL8LZ5XmlcQRuaw4NlH6L5tKtBqumfw12qTyBjMJWaY=",
+        "owner": "hyprwm",
+        "repo": "Hyprland",
+        "rev": "a6a518a1a789a7e6fcc6fecaa76bb57420f7f329",
+        "type": "github"
       },
       "original": {
-        "submodules": true,
-        "type": "git",
-        "url": "https://github.com/hyprwm/Hyprland"
+        "owner": "hyprwm",
+        "repo": "Hyprland",
+        "type": "github"
       }
     },
     "hyprland-guiutils": {
@@ -614,32 +627,10 @@
         "type": "github"
       }
     },
-    "privateConfig": {
-      "inputs": {
-        "flake-parts": [
-          "flake-parts"
-        ],
-        "import-tree": [
-          "import-tree"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1,
-        "narHash": "sha256-qZqzbzXOw67Rn8gYnFwXbB9D0IguJU/tVjoH8TumFkc=",
-        "path": "./stubPrivate",
-        "type": "path"
-      },
-      "original": {
-        "path": "./stubPrivate",
-        "type": "path"
-      }
-    },
     "root": {
       "inputs": {
         "agenix": "agenix",
+        "flake-file": "flake-file",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "hyprland": "hyprland",
@@ -648,7 +639,6 @@
         "nixpkgs-stable": "nixpkgs-stable",
         "nixvim": "nixvim",
         "noctalia": "noctalia",
-        "privateConfig": "privateConfig",
         "rose-pine-hyprcursor": "rose-pine-hyprcursor",
         "zen-browser": "zen-browser"
       }

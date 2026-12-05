@@ -3,6 +3,10 @@
   lib,
   ...
 }: {
+  flake-file.inputs = {
+    nixvim.url = "github:nix-community/nixvim";
+  };
+
   perSystem = {
     pkgs,
     self',
