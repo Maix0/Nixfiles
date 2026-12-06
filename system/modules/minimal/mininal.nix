@@ -5,7 +5,11 @@
 }: let
   moduleName = "minimal";
 in {
-  flake.modules.nixos.${moduleName} = {pkgs, ...}: {
+  flake.modules.nixos.${moduleName} = {
+    pkgs,
+    system,
+    ...
+  }: {
     imports = with inputs.self.modules.nixos; [
       min-greet
       min-nix
@@ -25,6 +29,7 @@ in {
       pathsToLink = ["/share/zsh"];
     };
     environment.defaultPackages = [pkgs.brightnessctl];
+    environment.systemPackages = [inputs.tack.packages.${system}.default];
     services.upower.enable = true;
   };
 

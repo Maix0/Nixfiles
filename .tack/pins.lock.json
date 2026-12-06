@@ -45,9 +45,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
-    "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
-    "lastModified": 1796442876,
+    "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+    "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+    "lastModified": 1796531898,
     "public": true
   },
   "hyprland": {
@@ -95,9 +95,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "ba8189fbbecf07533fd9de86965d6afbaad59e63",
-    "narHash": "sha256-YO2lLHsZE0gJQwvDFA/cdVzH0zwVlilE13VI4OKkwcs=",
-    "lastModified": 1796490701,
+    "rev": "077ddb546172105a8cefea9229bbd2577a7fc9a0",
+    "narHash": "sha256-SQwA57JOYoXPeX6f72OaL+ObTn6UnHSz8iMpL+43FeM=",
+    "lastModified": 1796551282,
     "public": true
   },
   "rose-pine-hyprcursor": {
@@ -122,9 +122,9 @@
     "type": "github",
     "owner": "0xc000022070",
     "repo": "zen-browser-flake",
-    "rev": "7d5b10c853b2c3e9ee06e9fcaa3ba60a4941b8e3",
-    "narHash": "sha256-u4K3BfcUDKU9kZ8fL6lgEj3YVIqy2uNmM6fTtTcSadI=",
-    "lastModified": 1796479291,
+    "rev": "3fbf7eed3c215aba7a64e37d4e75a28538d080b8",
+    "narHash": "sha256-aCCRGQjB/RYgGmHwBznaX4x7Cnrlmt21N9OVcECBipM=",
+    "lastModified": 1796508656,
     "public": true
   }
 }
