@@ -16,6 +16,7 @@ in {
       htop
       jq
       ltrace
+      rom
       nix-output-monitor
       oscclip
       ripgrep
